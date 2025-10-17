@@ -1,0 +1,6 @@
+C:\Users\UCLAB817\Documents\FunAlg-6414\Semana_9\JPSB_9\bin\Debug\JPSB_9.dll
+C:\Users\UCLAB817\Documents\FunAlg-6414\Semana_9\JPSB_9\bin\Debug\JPSB_9.pdb
+C:\Users\UCLAB817\Documents\FunAlg-6414\Semana_9\JPSB_9\obj\Debug\JPSB_9.csproj.AssemblyReference.cache
+C:\Users\UCLAB817\Documents\FunAlg-6414\Semana_9\JPSB_9\obj\Debug\JPSB_9.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB817\Documents\FunAlg-6414\Semana_9\JPSB_9\obj\Debug\JPSB_9.dll
+C:\Users\UCLAB817\Documents\FunAlg-6414\Semana_9\JPSB_9\obj\Debug\JPSB_9.pdb
